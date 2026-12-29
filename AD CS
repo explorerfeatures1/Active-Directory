@@ -23,7 +23,8 @@ john ntlm.txt --wordlist=/usr/share/wordlists/rockyou.txt --format=NT
 
 Если нашло уязвимых шаблонов:
 certipy find -u 'pentest@domain.com' -p 'password' -dc-ip 'ip od DC' -text -enabled -hide-admins -stdout
-
+#порой может помочь
+certipy-ad find -u 'pentest@domain.com' -p 'password' -dc-ip 10.10.10.10 -ns 10.10.10.10 -dc-host DC01.domain.local  -stdout -ldap-scheme ldap
 
 
 ESC15 
